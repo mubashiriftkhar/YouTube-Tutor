@@ -1,4 +1,4 @@
-# YouTube AI Tutor (FYP)
+# YouTube AI Tutor
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
